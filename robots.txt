@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bxaiqiyi.github.io/hebei-ocean-travel/sitemap.xml
